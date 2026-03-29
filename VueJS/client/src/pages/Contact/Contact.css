@@ -1,0 +1,33 @@
+.page {
+  padding: 44px 0;
+}
+.muted {
+  opacity: 0.8;
+  line-height: 1.7;
+  max-width: 70ch;
+}
+
+.contact-wrap {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.contact-card {
+  background: #fafafa;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.hint {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+@media (min-width: 920px) {
+  .contact-wrap {
+    grid-template-columns: 1.3fr 1fr;
+    align-items: start;
+  }
+}

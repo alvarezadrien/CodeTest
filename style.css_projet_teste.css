@@ -1,0 +1,32 @@
+body {
+    /* background-color: rgba(245, 245, 220, 0.888); */
+    background: linear-gradient(90deg, red, blue);
+    margin: 50px;
+}
+
+h1 {
+    font-size: 30px;
+    font-family: monospace;
+    color: #5f9ea0;
+    margin: 65px;
+    text-shadow: 5px 6px 8px black;
+}
+
+.flexbox {
+    font-family: sans-serif;
+    text-align: justify;
+    width: 40%;
+    border: 2px solid black;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+#img1 {
+    height: 300px;
+    width: 35%;
+    float: right;
+    margin-top: -110px;
+}
+
+

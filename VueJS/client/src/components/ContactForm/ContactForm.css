@@ -1,0 +1,50 @@
+.cform {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.06);
+}
+
+.cform__row {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.cform__label {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.cform__input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+.cform__input:focus {
+  border-color: rgba(0, 0, 0, 0.35);
+}
+
+.cform__btn {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 999px;
+  border: 0;
+  background: #111;
+  color: #fff;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.cform__error {
+  margin: 0;
+  color: #c1121f;
+  font-size: 13px;
+  font-weight: 700;
+}
+.cform__success {
+  margin: 12px 0 0;
+  color: #2a9d8f;
+  font-weight: 900;
+}

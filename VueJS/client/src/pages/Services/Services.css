@@ -1,0 +1,22 @@
+.page {
+  padding: 44px 0;
+}
+.muted {
+  opacity: 0.8;
+  line-height: 1.7;
+  max-width: 70ch;
+}
+
+.services-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.service {
+  background: #fafafa;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+}

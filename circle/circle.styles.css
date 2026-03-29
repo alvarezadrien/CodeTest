@@ -1,0 +1,12 @@
+h1 {
+    color: rgba(12, 118, 12, 0.844);
+}
+
+.circle {
+    margin: 10px;
+    width: 100px;
+    background: url(img/img\ plongée\ sous\ marine.jpg) center/cover;
+    height: 100px;
+    text-align: center;
+    border-radius: 100px;
+}
